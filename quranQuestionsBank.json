@@ -1,0 +1,11 @@
+{
+  "easy_pattern": "اكتب أول سورة {surahName} من البداية إلى قوله تعالى: ({endVerse})",
+  "medium_pattern": "أكمل قوله تعالى من سورة {surahName}: ({startVerse}...) إلى قوله: (...{endVerse})",
+  "hard_pattern": "اربط خواتيم سورة {surahName} بالوقوف على قراءتها الصحيحة، بدءاً من قوله: ({startVerse}) إلى آخر السورة.",
+  "meta": {
+    "version": "2.0.0",
+    "description": "قوالب التوليد الديناميكي لكامل المصحف الشريف - 114 سورة",
+    "supported_levels": ["easy", "medium", "hard"],
+    "min_questions_limit": 5
+  }
+}
